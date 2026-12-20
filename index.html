@@ -163,6 +163,8 @@
   .hp{position:absolute;left:-9999px}
   .note{font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
   .thanks{color:#15803d;font-weight:600}
+  .note.err{color:#b42318;font-weight:600}
+  #sendBtn[disabled]{opacity:.7;cursor:wait}
   .done{display:none;text-align:center;padding:40px 10px}
   form.sent .done{display:block}
   form.sent > :not(.done){display:none !important}
@@ -338,19 +340,18 @@
           <a class="mail" href="mailto:info@chonaplus.com">✉&nbsp; info@chonaplus.com</a>
           <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTIuNiAyMjEuNCIgd2lkdGg9IjI5Mi42IiBoZWlnaHQ9IjIyMS40Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMCIgeTE9IjAiIHgyPSIyOTIuNTgyNSIgeTI9IjIyMS40NCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjNkYzk3Ii8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiNjOWEyNGIiLz48c3RvcCBvZmZzZXQ9Ii43MiIgc3RvcC1jb2xvcj0iI2U4Y2Y4YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4N2YyZSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxLjU0MTI0OTk5OTk5OTk5LC0xOC41KSBzY2FsZSgxKSI+PHBhdGggZD0iTTE0Ny40OSwxMzkuODUgQTYyLDYyIDAgMSAxIDE0Ny40OSw2MC4xNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzYuMjMsMTY1LjMxIEwzNSwxNzcgTDM4LjY0LDEzMi42MyBaIiBmaWxsPSJ1cmwoI2cpIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNDYsMTAwIEgxNzQgTTE2MCw4NiBWMTE0IiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjwvZz48cGF0aCBkPSJNMjIuMTExNSAyMDkuODQ1UTE5LjE5NTUgMjA5Ljg0NSAxNy4xMTY1IDIwOC41NjkyNVExNS4wMzc1IDIwNy4yOTM1IDEzLjkyMzc1IDIwNS4wMTJRMTIuODEgMjAyLjczMDUgMTIuODEgMTk5LjcyUTEyLjgxIDE5Ni43MDk1IDEzLjkyMzc1IDE5NC40MjhRMTUuMDM3NSAxOTIuMTQ2NSAxNy4xMTY1IDE5MC44NzA3NVExOS4xOTU1IDE4OS41OTUgMjIuMTExNSAxODkuNTk1UTI1LjQ3MyAxODkuNTk1IDI3LjcxNCAxOTEuMjc1NzUwMDAwMDAwMDJRMjkuOTU1IDE5Mi45NTY1IDMwLjg1OTUgMTk1LjgwNUwyNy41NzkgMTk2LjcwOTVRMjcuMDEyIDE5NC44MDU5OTk5OTk5OTk5OCAyNS42NDg1IDE5My43MzI3NVEyNC4yODUgMTkyLjY1OTUgMjIuMTExNSAxOTIuNjU5NVEyMC4xNTQgMTkyLjY1OTUgMTguODUxMjUgMTkzLjUzN1ExNy41NDg1IDE5NC40MTQ1IDE2Ljg5Mzc1IDE5Ni4wMDA3NDk5OTk5OTk5OFExNi4yMzkgMTk3LjU4NyAxNi4yMjU1IDE5OS43MlExNi4yMjU1IDIwMS44NTMgMTYuODgwMjUgMjAzLjQzOTI1MDAwMDAwMDAyUTE3LjUzNSAyMDUuMDI1NSAxOC44NDQ1IDIwNS45MDNRMjAuMTU0IDIwNi43ODA1IDIyLjExMTUgMjA2Ljc4MDVRMjQuMjg1IDIwNi43ODA1IDI1LjY0ODUgMjA1LjcwMDQ5OTk5OTk5OTk4UTI3LjAxMiAyMDQuNjIwNSAyNy41NzkgMjAyLjczMDVMMzAuODU5NSAyMDMuNjM1UTI5Ljk1NSAyMDYuNDgzNSAyNy43MTQgMjA4LjE2NDI0OTk5OTk5OTk4UTI1LjQ3MyAyMDkuODQ1IDIyLjExMTUgMjA5Ljg0NVpNNDQuNjI5NSAyMDkuNDRWMTkwLjBINDcuODgyOTk5OTk5OTk5OTk2VjE5OC4xODA5OTk5OTk5OTk5OEg1Ny4wOVYxOTAuMEg2MC4zM1YyMDkuNDRINTcuMDlWMjAxLjIzMkg0Ny44ODI5OTk5OTk5OTk5OTZWMjA5LjQ0Wk04My4xMzE0OTk5OTk5OTk5OSAyMDkuODQ1UTgwLjIxNTQ5OTk5OTk5OTk5IDIwOS44NDUgNzguMTM2NDk5OTk5OTk5OTggMjA4LjU2OTI1UTc2LjA1NzQ5OTk5OTk5OTk5IDIwNy4yOTM1IDc0Ljk0Mzc1IDIwNS4wMTJRNzMuODMgMjAyLjczMDUgNzMuODMgMTk5LjcyUTczLjgzIDE5Ni43MDk1IDc0Ljk0Mzc1IDE5NC40MjhRNzYuMDU3NDk5OTk5OTk5OTkgMTkyLjE0NjUgNzguMTM2NDk5OTk5OTk5OTggMTkwLjg3MDc1UTgwLjIxNTQ5OTk5OTk5OTk5IDE4OS41OTUgODMuMTMxNDk5OTk5OTk5OTkgMTg5LjU5NVE4Ni4wNDc1IDE4OS41OTUgODguMTMzMjUgMTkwLjg3MDc1UTkwLjIxOSAxOTIuMTQ2NSA5MS4zMzI3NSAxOTQuNDI4UTkyLjQ0NjUgMTk2LjcwOTUgOTIuNDQ2NSAxOTkuNzJROTIuNDQ2NSAyMDIuNzMwNSA5MS4zMzI3NSAyMDUuMDEyUTkwLjIxOSAyMDcuMjkzNSA4OC4xMzMyNSAyMDguNTY5MjVRODYuMDQ3NSAyMDkuODQ1IDgzLjEzMTQ5OTk5OTk5OTk5IDIwOS44NDVaTTgzLjEzMTQ5OTk5OTk5OTk5IDIwNi43ODA1UTg1LjA4OSAyMDYuNzk0IDg2LjM5MTc1IDIwNS45MTY0OTk5OTk5OTk5OFE4Ny42OTQ0OTk5OTk5OTk5OSAyMDUuMDM5IDg4LjM0OTI0OTk5OTk5OTk4IDIwMy40NDZRODkuMDAzOTk5OTk5OTk5OTkgMjAxLjg1MyA4OS4wMDM5OTk5OTk5OTk5OSAxOTkuNzJRODkuMDAzOTk5OTk5OTk5OTkgMTk3LjU4NyA4OC4zNDkyNDk5OTk5OTk5OCAxOTYuMDE0MjVRODcuNjk0NDk5OTk5OTk5OTkgMTk0LjQ0MTUgODYuMzkxNzUgMTkzLjU2NFE4NS4wODkgMTkyLjY4NjUgODMuMTMxNDk5OTk5OTk5OTkgMTkyLjY1OTVRODEuMTczOTk5OTk5OTk5OTkgMTkyLjY0NiA3OS44Nzc5OTk5OTk5OTk5OSAxOTMuNTIzNVE3OC41ODIgMTk0LjQwMSA3Ny45MjcyNDk5OTk5OTk5OSAxOTUuOTk0UTc3LjI3MjUgMTk3LjU4NyA3Ny4yNzI1IDE5OS43MlE3Ny4yNzI1IDIwMS44NTMgNzcuOTIwNSAyMDMuNDI1NzVRNzguNTY4NSAyMDQuOTk4NSA3OS44NzEyNSAyMDUuODc2UTgxLjE3Mzk5OTk5OTk5OTk5IDIwNi43NTM1IDgzLjEzMTQ5OTk5OTk5OTk5IDIwNi43ODA1Wk0xMDUuOTQ2NSAyMDkuNDRWMTkwLjBIMTA5LjI0MDVMMTE4LjI1ODUgMjAzLjcwMjVWMTkwLjBIMTIxLjU1MjVWMjA5LjQ0SDExOC4yNTg1TDEwOS4yNDA1IDE5NS43Mzc1VjIwOS40NFpNMTM0Ljc4MjUgMjA5LjQ0IDE0MC45MTE1MDAwMDAwMDAwMiAxOTAuMEgxNDUuNjc3MDAwMDAwMDAwMDJMMTUxLjgwNiAyMDkuNDRIMTQ4LjQ1OEwxNDcuMTIxNSAyMDUuMjI4SDEzOS40NTM1MDAwMDAwMDAwMkwxMzguMTMwNSAyMDkuNDRaTTE0Ni4xNDk1MDAwMDAwMDAwMiAyMDIuMTkwNSAxNDMuMjYwNSAxOTMuMTQ1NSAxNDAuNDEyIDIwMi4xOTA1Wk0xODEuMjM2IDIwOS40NFYxOTAuMEgxODkuMjY4NTAwMDAwMDAwMDJRMTg5LjU1MiAxOTAuMCAxODkuOTk3NSAxOTAuMDIwMjVRMTkwLjQ0MyAxOTAuMDQwNSAxOTAuODIxIDE5MC4xMDhRMTkyLjUwODUgMTkwLjM2NDUgMTkzLjYwODc1IDE5MS4yMjg1UTE5NC43MDkgMTkyLjA5MjUgMTk1LjI0MjI1IDE5My40MDg3NVExOTUuNzc1NSAxOTQuNzI1IDE5NS43NzU1IDE5Ni4zMzE1UTE5NS43NzU1IDE5Ny45MjQ1IDE5NS4yMzU1IDE5OS4yNDA3NVExOTQuNjk1NSAyMDAuNTU3IDE5My41OTUyNTAwMDAwMDAwMiAyMDEuNDIxUTE5Mi40OTUgMjAyLjI4NSAxOTAuODIxIDIwMi41NDE0OTk5OTk5OTk5OFExOTAuNDQzIDIwMi41OTU1IDE4OS45OTA3NSAyMDIuNjIyNVExODkuNTM4NSAyMDIuNjQ5NSAxODkuMjY4NTAwMDAwMDAwMDIgMjAyLjY0OTVIMTg0LjQ4OTVWMjA5LjQ0Wk0xODQuNDg5NSAxOTkuNjEySDE4OS4xMzM1UTE4OS40MDM1IDE5OS42MTIgMTg5Ljc0MDk5OTk5OTk5OTk5IDE5OS41ODQ5OTk5OTk5OTk5OFExOTAuMDc4NSAxOTkuNTU4IDE5MC4zNjIgMTk5LjQ3N1ExOTEuMTcyIDE5OS4yNzQ1IDE5MS42Mzc3NDk5OTk5OTk5OCAxOTguNzYxNVExOTIuMTAzNSAxOTguMjQ4NSAxOTIuMjk5MjUgMTk3LjYwMDVRMTkyLjQ5NSAxOTYuOTUyNSAxOTIuNDk1IDE5Ni4zMzE1UTE5Mi40OTUgMTk1LjcxMDUgMTkyLjI5OTI1IDE5NS4wNTU3NVExOTIuMTAzNSAxOTQuNDAxIDE5MS42Mzc3NDk5OTk5OTk5OCAxOTMuODg4UTE5MS4xNzIgMTkzLjM3NSAxOTAuMzYyIDE5My4xNzI1UTE5MC4wNzg1IDE5My4wOTE1IDE4OS43NDA5OTk5OTk5OTk5OSAxOTMuMDcxMjVRMTg5LjQwMzUgMTkzLjA1MSAxODkuMTMzNSAxOTMuMDUxSDE4NC40ODk1Wk0yMDkuNTQ1NSAyMDkuNDRWMTkwLjBIMjEyLjc5OVYyMDYuMzg5SDIyMS4zODUwMDAwMDAwMDAwMlYyMDkuNDRaTTI0Mi4zMSAyMDkuODQ1UTIzOS45ODggMjA5Ljg0NSAyMzguMjI2MjUgMjA4Ljg5OTk5OTk5OTk5OTk4UTIzNi40NjQ1MDAwMDAwMDAwMiAyMDcuOTU0OTk5OTk5OTk5OTggMjM1LjQ3MjI1IDIwNi4yNDA1UTIzNC40OCAyMDQuNTI2IDIzNC40OCAyMDIuMjE3NVYxOTAuMDI3TDIzNy43NzQgMTkwLjBWMjAyLjEzNjVRMjM3Ljc3NCAyMDMuMjMgMjM4LjE0NTI1IDIwNC4wOTRRMjM4LjUxNjUgMjA0Ljk1OCAyMzkuMTUxIDIwNS41NTg3NVEyMzkuNzg1NSAyMDYuMTU5NSAyNDAuNjA5IDIwNi40N1EyNDEuNDMyNSAyMDYuNzgwNSAyNDIuMzEgMjA2Ljc4MDVRMjQzLjIxNDUwMDAwMDAwMDAyIDIwNi43ODA1IDI0NC4wMzEyNSAyMDYuNDYzMjVRMjQ0Ljg0OCAyMDYuMTQ2IDI0NS40ODI1MDAwMDAwMDAwMiAyMDUuNTQ1MjVRMjQ2LjExNyAyMDQuOTQ0NSAyNDYuNDgxNDk5OTk5OTk5OTggMjA0LjA4MDVRMjQ2Ljg0NiAyMDMuMjE2NSAyNDYuODQ2IDIwMi4xMzY1VjE5MC4wSDI1MC4xNDAwMDAwMDAwMDAwMVYyMDIuMjE3NVEyNTAuMTQwMDAwMDAwMDAwMDEgMjA0LjUyNiAyNDkuMTQ3NzUwMDAwMDAwMDMgMjA2LjI0MDVRMjQ4LjE1NTUwMDAwMDAwMDAyIDIwNy45NTQ5OTk5OTk5OTk5OCAyNDYuMzkzNzUgMjA4Ljg5OTk5OTk5OTk5OTk4UTI0NC42MzIgMjA5Ljg0NSAyNDIuMzEgMjA5Ljg0NVpNMjcxLjkxNTUwMDAwMDAwMDA3IDIwOS44NDVRMjY5Ljc4MjUgMjA5Ljg0NSAyNjguMDc0NzUgMjA5LjEwMjVRMjY2LjM2NyAyMDguMzU5OTk5OTk5OTk5OTkgMjY1LjI2Njc1IDIwNi45NzYyNVEyNjQuMTY2NTAwMDAwMDAwMDQgMjA1LjU5MjUgMjYzLjg2OTUgMjAzLjY4OUwyNjcuMjQ0NSAyMDMuMTc2UTI2Ny42NzY1MDAwMDAwMDAwMyAyMDQuOTA0IDI2OS4wMTk3NTAwMDAwMDAwNCAyMDUuODQ5UTI3MC4zNjMwMDAwMDAwMDAwNiAyMDYuNzk0IDI3Mi4xMTgwMDAwMDAwMDAwNSAyMDYuNzk0UTI3My4xNTc1IDIwNi43OTQgMjc0LjA3NTUwMDAwMDAwMDAzIDIwNi40N1EyNzQuOTkzNTAwMDAwMDAwMDQgMjA2LjE0NiAyNzUuNTY3MjUwMDAwMDAwMDYgMjA1LjUyNDk5OTk5OTk5OTk4UTI3Ni4xNDEgMjA0LjkwNCAyNzYuMTQxIDIwMy45OTk1UTI3Ni4xNDEgMjAzLjU5NDUgMjc2LjAwNjAwMDAwMDAwMDAzIDIwMy4yNTAyNVEyNzUuODcxMDAwMDAwMDAwMDQgMjAyLjkwNiAyNzUuNjA3NzUgMjAyLjYzNlEyNzUuMzQ0NTAwMDAwMDAwMDQgMjAyLjM2NTk5OTk5OTk5OTk5IDI3NC45MzI3NTAwMDAwMDAwNiAyMDIuMTQzMjVRMjc0LjUyMSAyMDEuOTIwNSAyNzMuOTgxMDAwMDAwMDAwMDUgMjAxLjc1ODVMMjY4Ljk1OTAwMDAwMDAwMDA2IDIwMC4yNzM1UTI2OC4zMTEwMDAwMDAwMDAwNCAyMDAuMDg0NSAyNjcuNTYxNzUwMDAwMDAwMSAxOTkuNzY3MjVRMjY2LjgxMjUwMDAwMDAwMDA2IDE5OS40NSAyNjYuMTQ0MjUwMDAwMDAwMDYgMTk4Ljg4OTc1UTI2NS40NzYwMDAwMDAwMDAwNiAxOTguMzI5NSAyNjUuMDUwNzUwMDAwMDAwMDUgMTk3LjQ1ODc1UTI2NC42MjU1MDAwMDAwMDAwNSAxOTYuNTg4IDI2NC42MjU1MDAwMDAwMDAwNSAxOTUuMzA1NVEyNjQuNjI1NTAwMDAwMDAwMDUgMTkzLjQyOSAyNjUuNTc3MjUwMDAwMDAwMDUgMTkyLjE1MzI1UTI2Ni41MjkwMDAwMDAwMDAwNSAxOTAuODc3NSAyNjguMTQyMjUwMDAwMDAwMDUgMTkwLjI0M1EyNjkuNzU1NTAwMDAwMDAwMDQgMTg5LjYwODUgMjcxLjcyNjUwMDAwMDAwMDA0IDE4OS42MjE5OTk5OTk5OTk5OVEyNzMuNzI0NTAwMDAwMDAwMDMgMTg5LjYzNTUgMjc1LjI5MDUwMDAwMDAwMDA3IDE5MC4zMDM3NVEyNzYuODU2NTAwMDAwMDAwMDQgMTkwLjk3MiAyNzcuOTA5NTAwMDAwMDAwMDQgMTkyLjI0MDk5OTk5OTk5OTk5UTI3OC45NjI1MDAwMDAwMDAwMyAxOTMuNTEgMjc5LjM5NDUwMDAwMDAwMDA1IDE5NS4zMDU1TDI3NS44OTggMTk1LjkxM1EyNzUuNjgyIDE5NC44ODcgMjc1LjA2Nzc1MDAwMDAwMDA1IDE5NC4xNjQ3NVEyNzQuNDUzNSAxOTMuNDQyNSAyNzMuNTY5MjUgMTkzLjA2NDVRMjcyLjY4NTAwMDAwMDAwMDA2IDE5Mi42ODY1IDI3MS42ODYwMDAwMDAwMDAwNCAxOTIuNjU5NVEyNzAuNzE0MDAwMDAwMDAwMDYgMTkyLjY0NiAyNjkuODgzNzUwMDAwMDAwMSAxOTIuOTQ5NzVRMjY5LjA1MzUwMDAwMDAwMDA0IDE5My4yNTM1IDI2OC41NDcyNTAwMDAwMDAxIDE5My44MjA0OTk5OTk5OTk5OFEyNjguMDQxMDAwMDAwMDAwMDUgMTk0LjM4NzUgMjY4LjA0MTAwMDAwMDAwMDA1IDE5NS4xNDM1UTI2OC4wNDEwMDAwMDAwMDAwNSAxOTUuODU5IDI2OC40NzMwMDAwMDAwMDAwNyAxOTYuMzExMjVRMjY4LjkwNTAwMDAwMDAwMDAzIDE5Ni43NjM1IDI2OS41NDYyNTAwMDAwMDAwNCAxOTcuMDI2NzVRMjcwLjE4NzUwMDAwMDAwMDA2IDE5Ny4yOSAyNzAuODQ5MDAwMDAwMDAwMDUgMTk3LjQ2NTVMMjc0LjMzMjAwMDAwMDAwMDA1IDE5OC40Mzc1UTI3NS4wNDc1IDE5OC42MjY1IDI3NS45Mzg1MDAwMDAwMDAwMyAxOTguOTUwNDk5OTk5OTk5OThRMjc2LjgyOTUwMDAwMDAwMDA1IDE5OS4yNzQ1IDI3Ny42NTMgMTk5Ljg1NVEyNzguNDc2NTAwMDAwMDAwMDQgMjAwLjQzNTUgMjc5LjAwOTc1MDAwMDAwMDA1IDIwMS4zODA0OTk5OTk5OTk5OFEyNzkuNTQzMDAwMDAwMDAwMDYgMjAyLjMyNTUgMjc5LjU0MzAwMDAwMDAwMDA2IDIwMy43ODM1UTI3OS41NDMwMDAwMDAwMDAwNiAyMDUuMjk1NSAyNzguOTE1MjUgMjA2LjQzNjI1UTI3OC4yODc1IDIwNy41NzcgMjc3LjIyMSAyMDguMzMzUTI3Ni4xNTQ1MDAwMDAwMDAwNCAyMDkuMDg5IDI3NC43ODQyNTAwMDAwMDAwNCAyMDkuNDY2OTk5OTk5OTk5OThRMjczLjQxNDAwMDAwMDAwMDA0IDIwOS44NDUgMjcxLjkxNTUwMDAwMDAwMDA3IDIwOS44NDVaIiBmaWxsPSJ1cmwoI2cpIi8+PC9zdmc+" alt="Chona Plus">
         </div>
-        <form action="https://formsubmit.co/info@chonaplus.com" method="POST">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
           <div class="done" id="done" role="status">
             <div class="done-icon"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <h3 data-i="f.thanks">Thank you!</h3>
             <p data-i="f.thanks2">We've received your message and aim to get back to you within one business day.</p>
             <button type="button" class="btn btn-bx" id="again" data-i="f.again">Send another message</button>
           </div>
-          <input type="hidden" name="_subject" value="New enquiry via chonaplus.com">
-          <input type="hidden" name="_template" value="box">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" id="nextUrl" value="https://chonaplus.com/#thanks">
+          <input type="hidden" name="access_key" value="616e7501-01dc-4234-9dcb-7a4b225f33e5">
+          <input type="hidden" name="subject" value="New enquiry via chonaplus.com">
+          <input type="hidden" name="from_name" value="Chona Plus website">
           <input type="hidden" name="language" id="formLang" value="en">
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" style="display:none">
           <div class="row">
             <div class="field"><label for="f-name" data-i="f.name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
             <div class="field"><label for="f-company" data-i="f.company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
@@ -370,7 +371,8 @@
             </select>
           </div>
           <div class="field"><label for="f-msg" data-i="f.msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
-          <button class="btn btn-bx" type="submit"><span data-i="f.send">Send message</span> →</button>
+          <button class="btn btn-bx" type="submit" id="sendBtn"><span data-i="f.send">Send message</span> →</button>
+          <p class="note err" id="formErr" role="alert" hidden></p>
           <p class="note" id="note" data-i="f.note">Your details are only used to respond to your enquiry.</p>
         </form>
       </div>
@@ -388,6 +390,7 @@
 <script>
 var I18N={
 en:{
+ "f.sending":"Sending…","f.err":"Sorry, something went wrong. Please try again, or email us at info@chonaplus.com.",
  "nav.services":"Services","nav.why":"Why us","nav.how":"How we work","nav.cta":"Get in touch",
  "hero.eyebrow":"Global remote support for online businesses",
  "hero.title":'Your customers, <em class="gold-text">looked after</em>. Your team, free to grow.',
@@ -422,6 +425,7 @@ en:{
  "foot.tag":"Global remote support"
 },
 nl:{
+ "f.sending":"Bezig met versturen…","f.err":"Sorry, er ging iets mis. Probeer het opnieuw of mail ons via info@chonaplus.com.",
  "nav.services":"Diensten","nav.why":"Waarom wij","nav.how":"Werkwijze","nav.cta":"Neem contact op",
  "hero.eyebrow":"Wereldwijde remote support voor online bedrijven",
  "hero.title":'Uw klanten <em class="gold-text">goed geholpen</em>. Uw team vrij om te groeien.',
@@ -456,6 +460,7 @@ nl:{
  "foot.tag":"Wereldwijde remote support"
 },
 th:{
+ "f.sending":"กำลังส่ง…","f.err":"ขออภัย เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง หรืออีเมลถึงเราที่ info@chonaplus.com",
  "nav.services":"บริการ","nav.why":"ทำไมต้องเรา","nav.how":"ขั้นตอนการทำงาน","nav.cta":"ติดต่อเรา",
  "hero.eyebrow":"บริการซัพพอร์ตทางไกลระดับสากลสำหรับธุรกิจออนไลน์",
  "hero.title":'ลูกค้าของคุณ<em class="gold-text">ได้รับการดูแลอย่างดี</em> ทีมของคุณมีเวลาเติบโต',
@@ -490,6 +495,7 @@ th:{
  "foot.tag":"บริการซัพพอร์ตทางไกลระดับสากล"
 },
 ja:{
+ "f.sending":"送信中…","f.err":"申し訳ございません。エラーが発生しました。もう一度お試しいただくか、info@chonaplus.com までメールでご連絡ください。",
  "nav.services":"サービス","nav.why":"選ばれる理由","nav.how":"ご利用の流れ","nav.cta":"お問い合わせ",
  "hero.eyebrow":"オンラインビジネスのためのグローバル・リモートサポート",
  "hero.title":'お客様対応は<em class="gold-text">私たちに</em>。あなたはビジネスの成長に。',
@@ -536,7 +542,6 @@ ja:{
     document.querySelectorAll('[data-i]').forEach(function(el){var k=el.getAttribute('data-i'); if(d[k]!=null) el.innerHTML=d[k];});
     document.getElementById('f-msg').placeholder=d['f.ph'];
     document.getElementById('formLang').value=l;
-    try{if(/^https?:$/.test(location.protocol))document.getElementById('nextUrl').value=location.origin+location.pathname+'#thanks';}catch(e){}
     try{localStorage.setItem('cp-lang',l)}catch(e){}
   }
   var saved=null; try{saved=localStorage.getItem('cp-lang')}catch(e){}
@@ -574,7 +579,23 @@ ja:{
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
     els.forEach(function(el){io.observe(el)});
   } else els.forEach(function(el){el.classList.add('in')});
-  var form=document.querySelector('#contact form');
+  var form=document.getElementById('contactForm'), btn=document.getElementById('sendBtn'), errEl=document.getElementById('formErr');
+  form.addEventListener('submit',function(e){
+    if(!window.fetch||!window.FormData) return;
+    e.preventDefault();
+    var d=I18N[root.lang]||I18N.en, label=btn.innerHTML;
+    errEl.hidden=true; btn.disabled=true; btn.textContent=d['f.sending'];
+    var data=new FormData(form);
+    var ctrl=('AbortController' in window)?new AbortController():null, t=setTimeout(function(){if(ctrl)ctrl.abort()},20000);
+    fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'},signal:ctrl?ctrl.signal:undefined})
+      .then(function(r){return r.json().catch(function(){return {success:r.ok}})})
+      .then(function(res){
+        if(res&&res.success){form.reset();form.classList.add('sent');document.getElementById('contact').scrollIntoView({behavior:'smooth'});}
+        else throw new Error('fail');
+      })
+      .catch(function(){errEl.textContent=d['f.err'];errEl.hidden=false;})
+      .then(function(){clearTimeout(t);btn.disabled=false;btn.innerHTML=label;document.getElementById('formLang').value=root.lang;});
+  });
   if(thanks){form.classList.add('sent'); setTimeout(function(){document.getElementById('contact').scrollIntoView()},100);}
   document.getElementById('again').addEventListener('click',function(){form.classList.remove('sent');try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}});
 })();
