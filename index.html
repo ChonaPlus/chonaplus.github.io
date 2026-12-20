@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chona Plus | Global customer service, after-sales &amp; e-commerce support</title>
+<meta name="description" content="Chona Plus is a global remote support partner for online businesses: customer service, after-sales, e-commerce operations and marketing in English, Dutch, Thai and Japanese.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0yMCAtMjAgMjEyLjUgMjEyLjAiPjxyZWN0IHg9Ii0yMCIgeT0iLTIwIiB3aWR0aD0iMjEyLjUiIGhlaWdodD0iMjEyLjAiIHJ4PSIzNiIgZmlsbD0iIzVDMEEyMyIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMCIgeDI9IjE3Mi41IiB5Mj0iMTcyLjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2YzZGM5NyIvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjYzlhMjRiIi8+PHN0b3Agb2Zmc2V0PSIuNzIiIHN0b3AtY29sb3I9IiNlOGNmOGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhODdmMmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTguNSwtMTguNSkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik0xNDcuNDksMTM5Ljg1IEE2Miw2MiAwIDEgMSAxNDcuNDksNjAuMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTc2LjIzLDE2NS4zMSBMMzUsMTc3IEwzOC42NCwxMzIuNjMgWiIgZmlsbD0idXJsKCNnKSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTQ2LDEwMCBIMTc0IE0xNjAsODYgVjExNCIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz48L2c+PC9zdmc+">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bx:#5c0a23; --bx-2:#470619; --bx-3:#7a1532;
+    --gold:#c9a24b; --gold-2:#e8cf8a;
+    --ink:#1a1216; --muted:#6c6266; --line:#ece6e3; --paper:#faf8f6; --card:#fff;
+    --radius:18px; --max:1160px;
+    --head:Manrope,Inter,system-ui,sans-serif; --body:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  }
+  html:lang(th){--head:"Noto Sans Thai",Manrope,sans-serif;--body:"Noto Sans Thai",Inter,sans-serif}
+  html:lang(ja){--head:"Noto Sans JP",Manrope,sans-serif;--body:"Noto Sans JP",Inter,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+  html:lang(th) body{line-height:1.8}
+  h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+  html:lang(th) h1,html:lang(th) h2,html:lang(th) h3,html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{letter-spacing:0;line-height:1.35}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .gold-text{background:linear-gradient(100deg,var(--gold) 0%,var(--gold-2) 45%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* header */
+  header{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .25s,box-shadow .25s}
+  header.scrolled{background:rgba(250,246,241,.9);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+  .nav .brand{color:var(--ink)}
+  .nav .mark{width:52px;height:52px;border-radius:14px;background-color:var(--bx);background-size:66%;box-shadow:0 6px 16px rgba(92,10,35,.25)}
+  .mark{display:block;width:50px;height:50px;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIuNSAxNzIuMCIgd2lkdGg9IjE3Mi41IiBoZWlnaHQ9IjE3Mi4wIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMCIgeTE9IjAiIHgyPSIxNzIuNSIgeTI9IjE3Mi4wIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmM2RjOTciLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2M5YTI0YiIvPjxzdG9wIG9mZnNldD0iLjcyIiBzdG9wLWNvbG9yPSIjZThjZjhhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTg3ZjJlIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTE4LjUsLTE4LjUpIHNjYWxlKDEpIj48cGF0aCBkPSJNMTQ3LjQ5LDEzOS44NSBBNjIsNjIgMCAxIDEgMTQ3LjQ5LDYwLjE1IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03Ni4yMywxNjUuMzEgTDM1LDE3NyBMMzguNjQsMTMyLjYzIFoiIGZpbGw9InVybCgjZykiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0NiwxMDAgSDE3NCBNMTYwLDg2IFYxMTQiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9nPjwvc3ZnPg==) center/contain no-repeat}
+  .mark.sm{width:38px;height:38px}
+  .brand>span,.brand div>span{font-family:Manrope,sans-serif;font-weight:700;letter-spacing:.28em;font-size:.95rem}
+  .nav-links{display:flex;align-items:center;gap:30px;font-size:.93rem}
+  .nav-links a{text-decoration:none;color:var(--ink);transition:color .15s}
+  .nav-links a:hover{color:var(--bx-3)}
+  .nav-links a.btn,.nav-links a.btn:hover{color:#fff}
+  .lang{position:relative}
+  .lang-btn{display:flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 12px 7px 9px;font:600 .85rem var(--body);cursor:pointer}
+  .lang-btn::after{content:"";width:6px;height:6px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-2px) rotate(45deg);margin-left:4px;transition:transform .2s}
+  .lang.open .lang-btn::after{transform:translateY(1px) rotate(-135deg)}
+  .flag{width:22px;height:15px;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:0 0 auto}
+  .lang-menu{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;min-width:180px;box-shadow:0 18px 40px rgba(26,18,22,.14);list-style:none;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s,transform .15s,visibility .15s;z-index:40}
+  .lang.open .lang-menu{opacity:1;visibility:visible;transform:none}
+  .lang-menu button{width:100%;display:flex;align-items:center;gap:10px;border:0;background:none;padding:10px 12px;border-radius:9px;font:500 .92rem var(--body);color:var(--ink);cursor:pointer;text-align:left}
+  .lang-menu button:hover{background:var(--paper)}
+  .lang-menu button.on{background:#f6ecef;color:var(--bx);font-weight:600}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font:600 1rem var(--body);transition:transform .15s,box-shadow .2s,background .2s,color .2s}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--bx-2)}
+  .btn-gold:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(201,162,75,.35)}
+  .btn-line{border:1px solid rgba(255,255,255,.35);color:#fff;background:transparent}
+  .btn-line:hover{background:#fff;color:var(--bx)}
+  .btn-bx{background:var(--bx);color:#fff}
+  .btn-outline{border:1px solid var(--ink);color:var(--ink);background:transparent}
+  .btn-outline:hover{background:var(--ink);color:#fff}
+  .btn-bx:hover{background:var(--bx-3);transform:translateY(-1px);box-shadow:0 10px 28px rgba(92,10,35,.3)}
+  .nav .btn{padding:10px 20px;font-size:.88rem}
+
+  /* hero */
+  .hero{background:radial-gradient(900px 520px at 90% 0%,#f3e6d6 0%,rgba(243,230,214,0) 70%),linear-gradient(180deg,#fbf7f2 0%,var(--paper) 100%);color:var(--ink);padding:150px 0 110px;position:relative;overflow:hidden}
+  .hero .eyebrow{color:var(--bx-3)}
+  .hero h1 em.gold-text{background:none;color:var(--bx-3);-webkit-text-fill-color:var(--bx-3)}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+  .eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
+  html:lang(th) .eyebrow,html:lang(ja) .eyebrow{letter-spacing:.06em}
+  .hero h1{font-size:clamp(2.4rem,5.2vw,4.1rem);margin-bottom:24px;font-weight:800}
+  .hero h1 em{font-style:normal}
+  .hero .lead{font-size:1.15rem;color:var(--muted);max-width:560px;margin-bottom:38px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .langs-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:44px}
+  .pill{font:500 .85rem var(--body);padding:7px 16px;border:1px solid rgba(92,10,35,.25);border-radius:999px;color:var(--bx);background:transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .pill:hover{border-color:var(--bx);background:rgba(92,10,35,.05)}
+  .pill.on{background:var(--bx);color:#fff;border-color:transparent;font-weight:600}
+
+  .panel{min-width:0;color:#fff;background:radial-gradient(400px 260px at 50% 0%,var(--bx-3) 0%,rgba(122,21,50,0) 75%),linear-gradient(180deg,var(--bx),var(--bx-2));border-radius:28px;padding:36px 32px 28px;box-shadow:0 40px 80px rgba(71,6,25,.28)}
+  .panel-brand{text-align:center;padding-bottom:26px;margin-bottom:22px;border-bottom:1px solid rgba(201,162,75,.3)}
+  .panel-brand .mark{width:130px;height:130px;margin:0 auto 18px}
+  .panel-brand span{font:700 1.05rem Manrope,sans-serif;letter-spacing:.42em;padding-left:.42em}
+  .panel h3{font:600 .82rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  html:lang(th) .panel h3,html:lang(ja) .panel h3{letter-spacing:.04em}
+  .clk{padding:16px 0;border-top:1px solid rgba(255,255,255,.1)}
+  .clk:first-of-type{border-top:0;padding-top:4px}
+  .clk-top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px}
+  .clk strong{display:block;font:600 1rem Manrope,sans-serif;color:#fff}
+  .clk small{color:rgba(255,255,255,.55);font-size:.8rem}
+  .clk .tm{font:700 2rem Manrope,sans-serif;color:#fff;line-height:1;font-variant-numeric:tabular-nums}
+  .bar{position:relative;height:4px;border-radius:4px;background:rgba(255,255,255,.12)}
+  .bar .biz{position:absolute;left:37.5%;width:37.5%;top:0;bottom:0;border-radius:4px;background:rgba(201,162,75,.45)}
+  .bar i{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(232,207,138,.2);transform:translate(-50%,-50%);transition:left .6s}
+  .clk-cap{margin-top:14px;text-align:center;color:var(--gold);font-size:.82rem}
+  /* sections */
+  section{padding:110px 0}
+  .sec-head{max-width:680px;margin-bottom:56px}
+  .sec-head .eyebrow{color:var(--bx-3)}
+  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin-bottom:16px}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .svc{background:var(--card);padding:36px 32px;position:relative;transition:background .25s}
+  .svc::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--bx),var(--gold));transition:width .35s}
+  .svc:hover::before{width:100%}
+  .svc:hover{background:#fffdfb}
+  .icon{width:48px;height:48px;border-radius:14px;background:var(--bx);display:grid;place-items:center;margin-bottom:22px}
+  .icon svg{width:22px;height:22px;stroke:var(--gold-2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:1.2rem;margin-bottom:10px}
+  .svc p{color:var(--muted);font-size:.96rem}
+
+  .why{background:linear-gradient(180deg,var(--bx-2),var(--bx));color:#fff}
+  .why .sec-head .eyebrow{color:var(--gold)}
+  .why .sec-head p{color:rgba(255,255,255,.68)}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .why-item{padding:30px 26px;border-radius:var(--radius);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:border-color .25s,transform .25s}
+  .why-item:hover{border-color:rgba(201,162,75,.55);transform:translateY(-3px)}
+  .why-item .num{font:800 2rem Manrope,sans-serif;display:block;margin-bottom:18px}
+  .why-item h3{font-size:1.12rem;margin-bottom:10px}
+  .why-item p{color:rgba(255,255,255,.68);font-size:.94rem}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+  .step{position:relative;padding:34px 30px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+  .step::before{counter-increment:s;content:"0" counter(s);font:800 .9rem Manrope,sans-serif;color:#fff;background:var(--bx);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+  .step h3{font-size:1.2rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.96rem}
+
+  /* contact */
+  .contact{padding-top:20px}
+  .contact-box{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(71,6,25,.12);border:1px solid var(--line)}
+  .contact-info{background:linear-gradient(160deg,var(--bx),var(--bx-2));color:#fff;padding:52px 46px;display:flex;flex-direction:column}
+  .contact-info .eyebrow{color:var(--gold)}
+  .contact-info h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:16px}
+  .contact-info p{color:rgba(255,255,255,.72);margin-bottom:30px}
+  .mail{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--gold-2);font-size:1.08rem}
+  .contact-info img{margin-top:auto;width:170px;padding-top:44px}
+  form{background:var(--card);padding:46px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{display:block;font-size:.84rem;font-weight:600;margin-bottom:6px}
+  .field{margin-bottom:18px}
+  input,select.f,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);transition:border-color .15s,box-shadow .15s}
+  input:focus,select.f:focus,textarea:focus{outline:none;border-color:var(--bx-3);box-shadow:0 0 0 3px rgba(122,21,50,.12)}
+  textarea{min-height:140px;resize:vertical}
+  form .btn{width:100%;justify-content:center}
+  .hp{position:absolute;left:-9999px}
+  .note{font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
+  .thanks{color:#15803d;font-weight:600}
+
+  footer{background:var(--bx-2);color:rgba(255,255,255,.6);padding:36px 0;font-size:.88rem;margin-top:110px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot a{color:var(--gold-2);text-decoration:none}
+
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:980px){
+    .hero-grid,.contact-box{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .services{grid-template-columns:1fr 1fr}
+    .nav-links a:not(.btn){display:none}
+  }
+  @media (max-width:640px){
+    .services,.steps,.why-grid,.row{grid-template-columns:1fr}
+    section{padding:80px 0}
+    .hero{padding:130px 0 90px}
+    .nav .btn{display:none}
+    .nav .brand>span{font-size:.85rem;letter-spacing:.22em}
+    .contact-info,form{padding:34px 26px}
+  }
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Chona Plus">
+      <i class="mark" role="img" aria-label="Chona Plus logo"></i>
+      <span>CHONA PLUS</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services" data-i="nav.services">Services</a>
+      <a href="#why" data-i="nav.why">Why us</a>
+      <a href="#how" data-i="nav.how">How we work</a>
+      <div class="lang" id="lang">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><img class="flag" id="langFlag" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3CclipPath%20id%3D%22t%22%3E%3Cpath%20d%3D%22M30%2C20h30v20zv20h-30zh-30v-20zv-20h30z%22/%3E%3C/clipPath%3E%3Crect%20width%3D%2260%22%20height%3D%2240%22%20fill%3D%22%23012169%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20clip-path%3D%22url%28%23t%29%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2212%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%227%22/%3E%3C/svg%3E" alt=""><span id="langCode">EN</span></button>
+        <ul class="lang-menu" role="menu"><li><button type="button" data-set="en"><img class="flag" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3CclipPath%20id%3D%22t%22%3E%3Cpath%20d%3D%22M30%2C20h30v20zv20h-30zh-30v-20zv-20h30z%22/%3E%3C/clipPath%3E%3Crect%20width%3D%2260%22%20height%3D%2240%22%20fill%3D%22%23012169%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20clip-path%3D%22url%28%23t%29%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2212%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%227%22/%3E%3C/svg%3E" alt="">English</button></li><li><button type="button" data-set="nl"><img class="flag" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%2321468B%22/%3E%3Crect%20width%3D%229%22%20height%3D%224%22%20fill%3D%22%23fff%22/%3E%3Crect%20width%3D%229%22%20height%3D%222%22%20fill%3D%22%23AE1C28%22/%3E%3C/svg%3E" alt="">Nederlands</button></li><li><button type="button" data-set="th"><img class="flag" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%23A51931%22/%3E%3Crect%20y%3D%221%22%20width%3D%229%22%20height%3D%224%22%20fill%3D%22%23F4F5F8%22/%3E%3Crect%20y%3D%222%22%20width%3D%229%22%20height%3D%222%22%20fill%3D%22%232D2A4A%22/%3E%3C/svg%3E" alt="">ไทย</button></li><li><button type="button" data-set="ja"><img class="flag" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%224.5%22%20cy%3D%223%22%20r%3D%221.8%22%20fill%3D%22%23BC002D%22/%3E%3C/svg%3E" alt="">日本語</button></li></ul>
+      </div>
+      <a href="#contact" class="btn btn-bx" data-i="nav.cta">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow" data-i="hero.eyebrow">Global remote support for online businesses</span>
+        <h1 data-i="hero.title">Your customers, <em class="gold-text">looked after</em>. Your team, free to grow.</h1>
+        <p class="lead" data-i="hero.lead">Chona Plus takes care of customer service, after-sales and the day-to-day running of your web shop, so you can focus on building your business.</p>
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-bx"><span data-i="hero.cta1">Start a conversation</span> →</a>
+          <a href="#services" class="btn btn-outline" data-i="hero.cta2">Explore services</a>
+        </div>
+        <div class="langs-strip" aria-label="Languages">
+          <button type="button" class="pill" data-set="en">English</button><button type="button" class="pill" data-set="nl">Nederlands</button><button type="button" class="pill" data-set="th">ไทย</button><button type="button" class="pill" data-set="ja">日本語</button>
+        </div>
+      </div>
+
+      <div class="panel reveal" aria-hidden="true">
+        <div class="panel-brand"><i class="mark"></i><span class="gold-text">CHONA PLUS</span></div>
+        <h3 data-i="clk.title">One team, every time zone</h3>
+        <div class="clk" data-tz="America/New_York"><div class="clk-top"><div><strong>New York</strong><small class="dn">&nbsp;</small></div><b class="tm">--:--</b></div><div class="bar"><span class="biz"></span><i></i></div></div>
+        <div class="clk" data-tz="Europe/Amsterdam"><div class="clk-top"><div><strong>Amsterdam</strong><small class="dn">&nbsp;</small></div><b class="tm">--:--</b></div><div class="bar"><span class="biz"></span><i></i></div></div>
+        <div class="clk" data-tz="Asia/Bangkok"><div class="clk-top"><div><strong>Bangkok</strong><small class="dn">&nbsp;</small></div><b class="tm">--:--</b></div><div class="bar"><span class="biz"></span><i></i></div></div>
+        <div class="clk" data-tz="Asia/Tokyo"><div class="clk-top"><div><strong>Tokyo</strong><small class="dn">&nbsp;</small></div><b class="tm">--:--</b></div><div class="bar"><span class="biz"></span><i></i></div></div>
+        <div class="clk-cap" data-i="clk.foot">Support for your customers, wherever they are</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i="svc.eyebrow">What we do</span>
+        <h2 data-i="svc.title">Everything that happens after "Add to cart"</h2>
+        <p data-i="svc.lead">Flexible support that plugs into your existing tools and processes, whether you need a few hours a week or a dedicated extension of your team.</p>
+      </div>
+      <div class="services reveal">
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+          <h3 data-i="s1t">Customer service</h3><p data-i="s1d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3 data-i="s2t">After-sales</h3><p data-i="s2d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></div>
+          <h3 data-i="s3t">E-commerce operations</h3><p data-i="s3d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></div>
+          <h3 data-i="s4t">Marketing</h3><p data-i="s4d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="10" rx="1"/><path d="M15 10h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg></div>
+          <h3 data-i="s5t">Logistics coordination</h3><p data-i="s5d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+          <h3 data-i="s6t">Back-office support</h3><p data-i="s6d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+          <h3 data-i="s7t">Translation &amp; localisation</h3><p data-i="s7d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div>
+          <h3 data-i="s8t">Reviews &amp; reputation</h3><p data-i="s8d"></p>
+        </div>
+        <div class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3 data-i="s9t">Support automation</h3><p data-i="s9d"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i="why.eyebrow">Why Chona Plus</span>
+        <h2 data-i="why.title">Hands-on experience, not a call-centre script</h2>
+        <p data-i="why.lead"></p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><span class="num gold-text">01</span><h3 data-i="w1t"></h3><p data-i="w1d"></p></div>
+        <div class="why-item reveal"><span class="num gold-text">02</span><h3 data-i="w2t"></h3><p data-i="w2d"></p></div>
+        <div class="why-item reveal"><span class="num gold-text">03</span><h3 data-i="w3t"></h3><p data-i="w3d"></p></div>
+        <div class="why-item reveal"><span class="num gold-text">04</span><h3 data-i="w4t"></h3><p data-i="w4d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i="how.eyebrow">How we work</span>
+        <h2 data-i="how.title">Up and running in three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3 data-i="h1t"></h3><p data-i="h1d"></p></div>
+        <div class="step reveal"><h3 data-i="h2t"></h3><p data-i="h2d"></p></div>
+        <div class="step reveal"><h3 data-i="h3t"></h3><p data-i="h3d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <div class="contact-info">
+          <span class="eyebrow" data-i="c.eyebrow">Contact</span>
+          <h2 data-i="c.title">Let's talk about your business</h2>
+          <p data-i="c.lead"></p>
+          <a class="mail" href="mailto:info@chonaplus.com">✉&nbsp; info@chonaplus.com</a>
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTIuNiAyMjEuNCIgd2lkdGg9IjI5Mi42IiBoZWlnaHQ9IjIyMS40Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMCIgeTE9IjAiIHgyPSIyOTIuNTgyNSIgeTI9IjIyMS40NCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjNkYzk3Ii8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiNjOWEyNGIiLz48c3RvcCBvZmZzZXQ9Ii43MiIgc3RvcC1jb2xvcj0iI2U4Y2Y4YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4N2YyZSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxLjU0MTI0OTk5OTk5OTk5LC0xOC41KSBzY2FsZSgxKSI+PHBhdGggZD0iTTE0Ny40OSwxMzkuODUgQTYyLDYyIDAgMSAxIDE0Ny40OSw2MC4xNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzYuMjMsMTY1LjMxIEwzNSwxNzcgTDM4LjY0LDEzMi42MyBaIiBmaWxsPSJ1cmwoI2cpIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNDYsMTAwIEgxNzQgTTE2MCw4NiBWMTE0IiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjwvZz48cGF0aCBkPSJNMjIuMTExNSAyMDkuODQ1UTE5LjE5NTUgMjA5Ljg0NSAxNy4xMTY1IDIwOC41NjkyNVExNS4wMzc1IDIwNy4yOTM1IDEzLjkyMzc1IDIwNS4wMTJRMTIuODEgMjAyLjczMDUgMTIuODEgMTk5LjcyUTEyLjgxIDE5Ni43MDk1IDEzLjkyMzc1IDE5NC40MjhRMTUuMDM3NSAxOTIuMTQ2NSAxNy4xMTY1IDE5MC44NzA3NVExOS4xOTU1IDE4OS41OTUgMjIuMTExNSAxODkuNTk1UTI1LjQ3MyAxODkuNTk1IDI3LjcxNCAxOTEuMjc1NzUwMDAwMDAwMDJRMjkuOTU1IDE5Mi45NTY1IDMwLjg1OTUgMTk1LjgwNUwyNy41NzkgMTk2LjcwOTVRMjcuMDEyIDE5NC44MDU5OTk5OTk5OTk5OCAyNS42NDg1IDE5My43MzI3NVEyNC4yODUgMTkyLjY1OTUgMjIuMTExNSAxOTIuNjU5NVEyMC4xNTQgMTkyLjY1OTUgMTguODUxMjUgMTkzLjUzN1ExNy41NDg1IDE5NC40MTQ1IDE2Ljg5Mzc1IDE5Ni4wMDA3NDk5OTk5OTk5OFExNi4yMzkgMTk3LjU4NyAxNi4yMjU1IDE5OS43MlExNi4yMjU1IDIwMS44NTMgMTYuODgwMjUgMjAzLjQzOTI1MDAwMDAwMDAyUTE3LjUzNSAyMDUuMDI1NSAxOC44NDQ1IDIwNS45MDNRMjAuMTU0IDIwNi43ODA1IDIyLjExMTUgMjA2Ljc4MDVRMjQuMjg1IDIwNi43ODA1IDI1LjY0ODUgMjA1LjcwMDQ5OTk5OTk5OTk4UTI3LjAxMiAyMDQuNjIwNSAyNy41NzkgMjAyLjczMDVMMzAuODU5NSAyMDMuNjM1UTI5Ljk1NSAyMDYuNDgzNSAyNy43MTQgMjA4LjE2NDI0OTk5OTk5OTk4UTI1LjQ3MyAyMDkuODQ1IDIyLjExMTUgMjA5Ljg0NVpNNDQuNjI5NSAyMDkuNDRWMTkwLjBINDcuODgyOTk5OTk5OTk5OTk2VjE5OC4xODA5OTk5OTk5OTk5OEg1Ny4wOVYxOTAuMEg2MC4zM1YyMDkuNDRINTcuMDlWMjAxLjIzMkg0Ny44ODI5OTk5OTk5OTk5OTZWMjA5LjQ0Wk04My4xMzE0OTk5OTk5OTk5OSAyMDkuODQ1UTgwLjIxNTQ5OTk5OTk5OTk5IDIwOS44NDUgNzguMTM2NDk5OTk5OTk5OTggMjA4LjU2OTI1UTc2LjA1NzQ5OTk5OTk5OTk5IDIwNy4yOTM1IDc0Ljk0Mzc1IDIwNS4wMTJRNzMuODMgMjAyLjczMDUgNzMuODMgMTk5LjcyUTczLjgzIDE5Ni43MDk1IDc0Ljk0Mzc1IDE5NC40MjhRNzYuMDU3NDk5OTk5OTk5OTkgMTkyLjE0NjUgNzguMTM2NDk5OTk5OTk5OTggMTkwLjg3MDc1UTgwLjIxNTQ5OTk5OTk5OTk5IDE4OS41OTUgODMuMTMxNDk5OTk5OTk5OTkgMTg5LjU5NVE4Ni4wNDc1IDE4OS41OTUgODguMTMzMjUgMTkwLjg3MDc1UTkwLjIxOSAxOTIuMTQ2NSA5MS4zMzI3NSAxOTQuNDI4UTkyLjQ0NjUgMTk2LjcwOTUgOTIuNDQ2NSAxOTkuNzJROTIuNDQ2NSAyMDIuNzMwNSA5MS4zMzI3NSAyMDUuMDEyUTkwLjIxOSAyMDcuMjkzNSA4OC4xMzMyNSAyMDguNTY5MjVRODYuMDQ3NSAyMDkuODQ1IDgzLjEzMTQ5OTk5OTk5OTk5IDIwOS44NDVaTTgzLjEzMTQ5OTk5OTk5OTk5IDIwNi43ODA1UTg1LjA4OSAyMDYuNzk0IDg2LjM5MTc1IDIwNS45MTY0OTk5OTk5OTk5OFE4Ny42OTQ0OTk5OTk5OTk5OSAyMDUuMDM5IDg4LjM0OTI0OTk5OTk5OTk4IDIwMy40NDZRODkuMDAzOTk5OTk5OTk5OTkgMjAxLjg1MyA4OS4wMDM5OTk5OTk5OTk5OSAxOTkuNzJRODkuMDAzOTk5OTk5OTk5OTkgMTk3LjU4NyA4OC4zNDkyNDk5OTk5OTk5OCAxOTYuMDE0MjVRODcuNjk0NDk5OTk5OTk5OTkgMTk0LjQ0MTUgODYuMzkxNzUgMTkzLjU2NFE4NS4wODkgMTkyLjY4NjUgODMuMTMxNDk5OTk5OTk5OTkgMTkyLjY1OTVRODEuMTczOTk5OTk5OTk5OTkgMTkyLjY0NiA3OS44Nzc5OTk5OTk5OTk5OSAxOTMuNTIzNVE3OC41ODIgMTk0LjQwMSA3Ny45MjcyNDk5OTk5OTk5OSAxOTUuOTk0UTc3LjI3MjUgMTk3LjU4NyA3Ny4yNzI1IDE5OS43MlE3Ny4yNzI1IDIwMS44NTMgNzcuOTIwNSAyMDMuNDI1NzVRNzguNTY4NSAyMDQuOTk4NSA3OS44NzEyNSAyMDUuODc2UTgxLjE3Mzk5OTk5OTk5OTk5IDIwNi43NTM1IDgzLjEzMTQ5OTk5OTk5OTk5IDIwNi43ODA1Wk0xMDUuOTQ2NSAyMDkuNDRWMTkwLjBIMTA5LjI0MDVMMTE4LjI1ODUgMjAzLjcwMjVWMTkwLjBIMTIxLjU1MjVWMjA5LjQ0SDExOC4yNTg1TDEwOS4yNDA1IDE5NS43Mzc1VjIwOS40NFpNMTM0Ljc4MjUgMjA5LjQ0IDE0MC45MTE1MDAwMDAwMDAwMiAxOTAuMEgxNDUuNjc3MDAwMDAwMDAwMDJMMTUxLjgwNiAyMDkuNDRIMTQ4LjQ1OEwxNDcuMTIxNSAyMDUuMjI4SDEzOS40NTM1MDAwMDAwMDAwMkwxMzguMTMwNSAyMDkuNDRaTTE0Ni4xNDk1MDAwMDAwMDAwMiAyMDIuMTkwNSAxNDMuMjYwNSAxOTMuMTQ1NSAxNDAuNDEyIDIwMi4xOTA1Wk0xODEuMjM2IDIwOS40NFYxOTAuMEgxODkuMjY4NTAwMDAwMDAwMDJRMTg5LjU1MiAxOTAuMCAxODkuOTk3NSAxOTAuMDIwMjVRMTkwLjQ0MyAxOTAuMDQwNSAxOTAuODIxIDE5MC4xMDhRMTkyLjUwODUgMTkwLjM2NDUgMTkzLjYwODc1IDE5MS4yMjg1UTE5NC43MDkgMTkyLjA5MjUgMTk1LjI0MjI1IDE5My40MDg3NVExOTUuNzc1NSAxOTQuNzI1IDE5NS43NzU1IDE5Ni4zMzE1UTE5NS43NzU1IDE5Ny45MjQ1IDE5NS4yMzU1IDE5OS4yNDA3NVExOTQuNjk1NSAyMDAuNTU3IDE5My41OTUyNTAwMDAwMDAwMiAyMDEuNDIxUTE5Mi40OTUgMjAyLjI4NSAxOTAuODIxIDIwMi41NDE0OTk5OTk5OTk5OFExOTAuNDQzIDIwMi41OTU1IDE4OS45OTA3NSAyMDIuNjIyNVExODkuNTM4NSAyMDIuNjQ5NSAxODkuMjY4NTAwMDAwMDAwMDIgMjAyLjY0OTVIMTg0LjQ4OTVWMjA5LjQ0Wk0xODQuNDg5NSAxOTkuNjEySDE4OS4xMzM1UTE4OS40MDM1IDE5OS42MTIgMTg5Ljc0MDk5OTk5OTk5OTk5IDE5OS41ODQ5OTk5OTk5OTk5OFExOTAuMDc4NSAxOTkuNTU4IDE5MC4zNjIgMTk5LjQ3N1ExOTEuMTcyIDE5OS4yNzQ1IDE5MS42Mzc3NDk5OTk5OTk5OCAxOTguNzYxNVExOTIuMTAzNSAxOTguMjQ4NSAxOTIuMjk5MjUgMTk3LjYwMDVRMTkyLjQ5NSAxOTYuOTUyNSAxOTIuNDk1IDE5Ni4zMzE1UTE5Mi40OTUgMTk1LjcxMDUgMTkyLjI5OTI1IDE5NS4wNTU3NVExOTIuMTAzNSAxOTQuNDAxIDE5MS42Mzc3NDk5OTk5OTk5OCAxOTMuODg4UTE5MS4xNzIgMTkzLjM3NSAxOTAuMzYyIDE5My4xNzI1UTE5MC4wNzg1IDE5My4wOTE1IDE4OS43NDA5OTk5OTk5OTk5OSAxOTMuMDcxMjVRMTg5LjQwMzUgMTkzLjA1MSAxODkuMTMzNSAxOTMuMDUxSDE4NC40ODk1Wk0yMDkuNTQ1NSAyMDkuNDRWMTkwLjBIMjEyLjc5OVYyMDYuMzg5SDIyMS4zODUwMDAwMDAwMDAwMlYyMDkuNDRaTTI0Mi4zMSAyMDkuODQ1UTIzOS45ODggMjA5Ljg0NSAyMzguMjI2MjUgMjA4Ljg5OTk5OTk5OTk5OTk4UTIzNi40NjQ1MDAwMDAwMDAwMiAyMDcuOTU0OTk5OTk5OTk5OTggMjM1LjQ3MjI1IDIwNi4yNDA1UTIzNC40OCAyMDQuNTI2IDIzNC40OCAyMDIuMjE3NVYxOTAuMDI3TDIzNy43NzQgMTkwLjBWMjAyLjEzNjVRMjM3Ljc3NCAyMDMuMjMgMjM4LjE0NTI1IDIwNC4wOTRRMjM4LjUxNjUgMjA0Ljk1OCAyMzkuMTUxIDIwNS41NTg3NVEyMzkuNzg1NSAyMDYuMTU5NSAyNDAuNjA5IDIwNi40N1EyNDEuNDMyNSAyMDYuNzgwNSAyNDIuMzEgMjA2Ljc4MDVRMjQzLjIxNDUwMDAwMDAwMDAyIDIwNi43ODA1IDI0NC4wMzEyNSAyMDYuNDYzMjVRMjQ0Ljg0OCAyMDYuMTQ2IDI0NS40ODI1MDAwMDAwMDAwMiAyMDUuNTQ1MjVRMjQ2LjExNyAyMDQuOTQ0NSAyNDYuNDgxNDk5OTk5OTk5OTggMjA0LjA4MDVRMjQ2Ljg0NiAyMDMuMjE2NSAyNDYuODQ2IDIwMi4xMzY1VjE5MC4wSDI1MC4xNDAwMDAwMDAwMDAwMVYyMDIuMjE3NVEyNTAuMTQwMDAwMDAwMDAwMDEgMjA0LjUyNiAyNDkuMTQ3NzUwMDAwMDAwMDMgMjA2LjI0MDVRMjQ4LjE1NTUwMDAwMDAwMDAyIDIwNy45NTQ5OTk5OTk5OTk5OCAyNDYuMzkzNzUgMjA4Ljg5OTk5OTk5OTk5OTk4UTI0NC42MzIgMjA5Ljg0NSAyNDIuMzEgMjA5Ljg0NVpNMjcxLjkxNTUwMDAwMDAwMDA3IDIwOS44NDVRMjY5Ljc4MjUgMjA5Ljg0NSAyNjguMDc0NzUgMjA5LjEwMjVRMjY2LjM2NyAyMDguMzU5OTk5OTk5OTk5OTkgMjY1LjI2Njc1IDIwNi45NzYyNVEyNjQuMTY2NTAwMDAwMDAwMDQgMjA1LjU5MjUgMjYzLjg2OTUgMjAzLjY4OUwyNjcuMjQ0NSAyMDMuMTc2UTI2Ny42NzY1MDAwMDAwMDAwMyAyMDQuOTA0IDI2OS4wMTk3NTAwMDAwMDAwNCAyMDUuODQ5UTI3MC4zNjMwMDAwMDAwMDAwNiAyMDYuNzk0IDI3Mi4xMTgwMDAwMDAwMDAwNSAyMDYuNzk0UTI3My4xNTc1IDIwNi43OTQgMjc0LjA3NTUwMDAwMDAwMDAzIDIwNi40N1EyNzQuOTkzNTAwMDAwMDAwMDQgMjA2LjE0NiAyNzUuNTY3MjUwMDAwMDAwMDYgMjA1LjUyNDk5OTk5OTk5OTk4UTI3Ni4xNDEgMjA0LjkwNCAyNzYuMTQxIDIwMy45OTk1UTI3Ni4xNDEgMjAzLjU5NDUgMjc2LjAwNjAwMDAwMDAwMDAzIDIwMy4yNTAyNVEyNzUuODcxMDAwMDAwMDAwMDQgMjAyLjkwNiAyNzUuNjA3NzUgMjAyLjYzNlEyNzUuMzQ0NTAwMDAwMDAwMDQgMjAyLjM2NTk5OTk5OTk5OTk5IDI3NC45MzI3NTAwMDAwMDAwNiAyMDIuMTQzMjVRMjc0LjUyMSAyMDEuOTIwNSAyNzMuOTgxMDAwMDAwMDAwMDUgMjAxLjc1ODVMMjY4Ljk1OTAwMDAwMDAwMDA2IDIwMC4yNzM1UTI2OC4zMTEwMDAwMDAwMDAwNCAyMDAuMDg0NSAyNjcuNTYxNzUwMDAwMDAwMSAxOTkuNzY3MjVRMjY2LjgxMjUwMDAwMDAwMDA2IDE5OS40NSAyNjYuMTQ0MjUwMDAwMDAwMDYgMTk4Ljg4OTc1UTI2NS40NzYwMDAwMDAwMDAwNiAxOTguMzI5NSAyNjUuMDUwNzUwMDAwMDAwMDUgMTk3LjQ1ODc1UTI2NC42MjU1MDAwMDAwMDAwNSAxOTYuNTg4IDI2NC42MjU1MDAwMDAwMDAwNSAxOTUuMzA1NVEyNjQuNjI1NTAwMDAwMDAwMDUgMTkzLjQyOSAyNjUuNTc3MjUwMDAwMDAwMDUgMTkyLjE1MzI1UTI2Ni41MjkwMDAwMDAwMDAwNSAxOTAuODc3NSAyNjguMTQyMjUwMDAwMDAwMDUgMTkwLjI0M1EyNjkuNzU1NTAwMDAwMDAwMDQgMTg5LjYwODUgMjcxLjcyNjUwMDAwMDAwMDA0IDE4OS42MjE5OTk5OTk5OTk5OVEyNzMuNzI0NTAwMDAwMDAwMDMgMTg5LjYzNTUgMjc1LjI5MDUwMDAwMDAwMDA3IDE5MC4zMDM3NVEyNzYuODU2NTAwMDAwMDAwMDQgMTkwLjk3MiAyNzcuOTA5NTAwMDAwMDAwMDQgMTkyLjI0MDk5OTk5OTk5OTk5UTI3OC45NjI1MDAwMDAwMDAwMyAxOTMuNTEgMjc5LjM5NDUwMDAwMDAwMDA1IDE5NS4zMDU1TDI3NS44OTggMTk1LjkxM1EyNzUuNjgyIDE5NC44ODcgMjc1LjA2Nzc1MDAwMDAwMDA1IDE5NC4xNjQ3NVEyNzQuNDUzNSAxOTMuNDQyNSAyNzMuNTY5MjUgMTkzLjA2NDVRMjcyLjY4NTAwMDAwMDAwMDA2IDE5Mi42ODY1IDI3MS42ODYwMDAwMDAwMDAwNCAxOTIuNjU5NVEyNzAuNzE0MDAwMDAwMDAwMDYgMTkyLjY0NiAyNjkuODgzNzUwMDAwMDAwMSAxOTIuOTQ5NzVRMjY5LjA1MzUwMDAwMDAwMDA0IDE5My4yNTM1IDI2OC41NDcyNTAwMDAwMDAxIDE5My44MjA0OTk5OTk5OTk5OFEyNjguMDQxMDAwMDAwMDAwMDUgMTk0LjM4NzUgMjY4LjA0MTAwMDAwMDAwMDA1IDE5NS4xNDM1UTI2OC4wNDEwMDAwMDAwMDAwNSAxOTUuODU5IDI2OC40NzMwMDAwMDAwMDAwNyAxOTYuMzExMjVRMjY4LjkwNTAwMDAwMDAwMDAzIDE5Ni43NjM1IDI2OS41NDYyNTAwMDAwMDAwNCAxOTcuMDI2NzVRMjcwLjE4NzUwMDAwMDAwMDA2IDE5Ny4yOSAyNzAuODQ5MDAwMDAwMDAwMDUgMTk3LjQ2NTVMMjc0LjMzMjAwMDAwMDAwMDA1IDE5OC40Mzc1UTI3NS4wNDc1IDE5OC42MjY1IDI3NS45Mzg1MDAwMDAwMDAwMyAxOTguOTUwNDk5OTk5OTk5OThRMjc2LjgyOTUwMDAwMDAwMDA1IDE5OS4yNzQ1IDI3Ny42NTMgMTk5Ljg1NVEyNzguNDc2NTAwMDAwMDAwMDQgMjAwLjQzNTUgMjc5LjAwOTc1MDAwMDAwMDA1IDIwMS4zODA0OTk5OTk5OTk5OFEyNzkuNTQzMDAwMDAwMDAwMDYgMjAyLjMyNTUgMjc5LjU0MzAwMDAwMDAwMDA2IDIwMy43ODM1UTI3OS41NDMwMDAwMDAwMDAwNiAyMDUuMjk1NSAyNzguOTE1MjUgMjA2LjQzNjI1UTI3OC4yODc1IDIwNy41NzcgMjc3LjIyMSAyMDguMzMzUTI3Ni4xNTQ1MDAwMDAwMDAwNCAyMDkuMDg5IDI3NC43ODQyNTAwMDAwMDAwNCAyMDkuNDY2OTk5OTk5OTk5OThRMjczLjQxNDAwMDAwMDAwMDA0IDIwOS44NDUgMjcxLjkxNTUwMDAwMDAwMDA3IDIwOS44NDVaIiBmaWxsPSJ1cmwoI2cpIi8+PC9zdmc+" alt="Chona Plus">
+        </div>
+        <form action="https://formsubmit.co/info@chonaplus.com" method="POST">
+          <input type="hidden" name="_subject" value="New enquiry via chonaplus.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://chonaplus.com/#thanks">
+          <input type="hidden" name="language" id="formLang" value="en">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+          <div class="row">
+            <div class="field"><label for="f-name" data-i="f.name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="f-company" data-i="f.company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="field"><label for="f-email" data-i="f.email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+          <div class="field">
+            <label for="f-topic" data-i="f.topic">I'm interested in</label>
+            <select id="f-topic" class="f" name="interest">
+              <option data-i="o1">Customer service</option>
+              <option data-i="o2">After-sales</option>
+              <option data-i="o3">E-commerce operations</option>
+              <option data-i="o4">Marketing</option>
+              <option data-i="o6">Translation &amp; localisation</option>
+              <option data-i="o7">Reviews &amp; reputation</option>
+              <option data-i="o8">Support automation</option>
+              <option data-i="o5">Something else</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-msg" data-i="f.msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
+          <button class="btn btn-bx" type="submit"><span data-i="f.send">Send message</span> →</button>
+          <p class="note" id="note" data-i="f.note">Your details are only used to respond to your enquiry.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><i class="mark sm" aria-hidden="true"></i><div><span style="color:#fff;display:block">CHONA PLUS</span><small data-i="foot.tag" style="color:rgba(255,255,255,.55);font-size:.82rem">Global remote support</small></div></div>
+    <a href="mailto:info@chonaplus.com">info@chonaplus.com</a>
+  </div>
+</footer>
+
+<script>
+var I18N={
+en:{
+ "nav.services":"Services","nav.why":"Why us","nav.how":"How we work","nav.cta":"Get in touch",
+ "hero.eyebrow":"Global remote support for online businesses",
+ "hero.title":'Your customers, <em class="gold-text">looked after</em>. Your team, free to grow.',
+ "hero.lead":"Chona Plus takes care of customer service, after-sales and the day-to-day running of your web shop, so you can focus on building your business.",
+ "hero.cta1":"Start a conversation","hero.cta2":"Explore services",
+ "clk.title":"One team, every time zone","clk.foot":"Support for your customers, wherever they are",
+ "svc.eyebrow":"What we do","svc.title":"Everything that happens after \u201cAdd to cart\u201d",
+ "svc.lead":"Flexible support that plugs into your existing tools and processes, whether you need a few hours a week or a dedicated extension of your team.",
+ "s1t":"Customer service","s1d":"Friendly, accurate replies by email, chat and helpdesk, in multiple languages and in your brand's tone of voice.",
+ "s2t":"After-sales","s2d":"Returns, warranty claims and complaints handled carefully, from first contact to final solution.",
+ "s3t":"E-commerce operations","s3d":"Order processing, product listings, stock updates and keeping your web shop running smoothly.",
+ "s4t":"Marketing","s4d":"Newsletters, social media content, product copy and campaign support that brings customers back.",
+ "s5t":"Logistics coordination","s5d":"Liaising with carriers, suppliers and workshops so deliveries and repairs stay on track.",
+ "s6t":"Back-office support","s6d":"Administration, documentation, registrations and the small tasks that quietly eat up your week.",
+ "s7t":"Translation & localisation","s7d":"Website, product pages, emails and help articles translated and adapted for English, Dutch, Thai and Japanese audiences.","s8t":"Reviews & reputation","s8d":"Professional responses to reviews on platforms such as Trustpilot and Google, turning feedback into trust.","s9t":"Support automation","s9d":"Help centres, FAQ pages, reply templates and AI-assisted workflows that answer customers faster, without losing the personal touch.",
+ "o6":"Translation & localisation","o7":"Reviews & reputation","o8":"Support automation",
+ "why.eyebrow":"Why Chona Plus","why.title":"Hands-on experience, not a call-centre script",
+ "why.lead":"We know e-commerce from the inside, and we treat your customers the way you would.",
+ "w1t":"Across time zones","w1d":"We work across Europe and Asia, so your customers get answers sooner, wherever they are.",
+ "w2t":"Four languages","w2d":"Clear, natural communication in English, Dutch, Thai and Japanese, without the awkward feel of outsourced support.",
+ "w3t":"E-commerce know-how","w3d":"Years of hands-on experience with web shops, helpdesk platforms, warranty processes and dealer networks.",
+ "w4t":"Flexible and scalable","w4d":"Scale up for peak season, scale down when it's quiet. You only pay for the support you actually need.",
+ "how.eyebrow":"How we work","how.title":"Up and running in three steps",
+ "h1t":"Get acquainted","h1d":"We learn about your business, your customers and where you need a hand.",
+ "h2t":"Set up","h2d":"We connect to your tools, agree on tone, processes and reporting, and start with a trial period.",
+ "h3t":"Grow together","h3d":"Regular check-ins keep the quality high, and the support grows along with your business.",
+ "c.eyebrow":"Contact","c.title":"Let's talk about your business","c.lead":"Tell us a little about what you need. We'll get back to you within one business day.",
+ "f.name":"Name","f.company":"Company","f.email":"Email","f.topic":"I'm interested in","f.msg":"Message",
+ "f.ph":"Tell us about your business and what you'd like help with\u2026","f.send":"Send message",
+ "f.note":"Your details are only used to respond to your enquiry.","f.thanks":"Thank you! Your message has been sent. We'll be in touch soon.",
+ "o1":"Customer service","o2":"After-sales","o3":"E-commerce operations","o4":"Marketing","o5":"Something else",
+ "foot.tag":"Global remote support"
+},
+nl:{
+ "nav.services":"Diensten","nav.why":"Waarom wij","nav.how":"Werkwijze","nav.cta":"Neem contact op",
+ "hero.eyebrow":"Wereldwijde remote support voor online bedrijven",
+ "hero.title":'Uw klanten <em class="gold-text">goed geholpen</em>. Uw team vrij om te groeien.',
+ "hero.lead":"Chona Plus neemt klantenservice, after-sales en de dagelijkse operatie van uw webshop uit handen, zodat u zich kunt richten op het laten groeien van uw bedrijf.",
+ "hero.cta1":"Start een gesprek","hero.cta2":"Bekijk diensten",
+ "clk.title":"Eén team, elke tijdzone","clk.foot":"Ondersteuning voor uw klanten, waar ze ook zijn",
+ "svc.eyebrow":"Wat we doen","svc.title":"Alles wat er gebeurt na \u201cIn winkelwagen\u201d",
+ "svc.lead":"Flexibele ondersteuning die aansluit op uw bestaande systemen en processen, of u nu een paar uur per week nodig heeft of een vaste uitbreiding van uw team.",
+ "s1t":"Klantenservice","s1d":"Vriendelijke, accurate antwoorden via e-mail, chat en helpdesk, in meerdere talen en in de tone of voice van uw merk.",
+ "s2t":"After-sales","s2d":"Retouren, garantieclaims en klachten zorgvuldig afgehandeld, van eerste contact tot definitieve oplossing.",
+ "s3t":"E-commerce operatie","s3d":"Orderverwerking, productpagina's, voorraadbeheer en een webshop die soepel blijft draaien.",
+ "s4t":"Marketing","s4d":"Nieuwsbrieven, social media, productteksten en campagne-ondersteuning die klanten laat terugkomen.",
+ "s5t":"Logistieke coördinatie","s5d":"Afstemming met vervoerders, leveranciers en werkplaatsen, zodat leveringen en reparaties op schema blijven.",
+ "s6t":"Backoffice-ondersteuning","s6d":"Administratie, documentatie, registraties en de kleine taken die ongemerkt uw week opslokken.",
+ "s7t":"Vertaling & lokalisatie","s7d":"Website, productpagina's, e-mails en helpartikelen vertaald en aangepast voor Engels-, Nederlands-, Thais- en Japanstalige klanten.","s8t":"Reviews & reputatie","s8d":"Professionele reacties op reviews op platforms zoals Trustpilot en Google, zodat feedback vertrouwen oplevert.","s9t":"Support-automatisering","s9d":"Helpcentra, FAQ-pagina's, standaardantwoorden en AI-ondersteunde workflows die klanten sneller helpen, zonder het persoonlijke contact te verliezen.",
+ "o6":"Vertaling & lokalisatie","o7":"Reviews & reputatie","o8":"Support-automatisering",
+ "why.eyebrow":"Waarom Chona Plus","why.title":"Praktijkervaring, geen callcenter-script",
+ "why.lead":"We kennen e-commerce van binnenuit en behandelen uw klanten zoals u dat zelf zou doen.",
+ "w1t":"Over tijdzones heen","w1d":"We werken in Europa en Azië, zodat uw klanten sneller antwoord krijgen, waar ze ook zijn.",
+ "w2t":"Vier talen","w2d":"Heldere, natuurlijke communicatie in het Engels, Nederlands, Thais en Japans, zonder het stroeve gevoel van uitbesteedde support.",
+ "w3t":"Kennis van e-commerce","w3d":"Jarenlange praktijkervaring met webshops, helpdesksystemen, garantieprocessen en dealernetwerken.",
+ "w4t":"Flexibel en schaalbaar","w4d":"Opschalen in het hoogseizoen, afschalen als het rustig is. U betaalt alleen voor de ondersteuning die u echt nodig heeft.",
+ "how.eyebrow":"Werkwijze","how.title":"In drie stappen aan de slag",
+ "h1t":"Kennismaken","h1d":"We leren uw bedrijf, uw klanten en de plekken waar u hulp kunt gebruiken kennen.",
+ "h2t":"Inrichten","h2d":"We sluiten aan op uw systemen, spreken tone of voice, processen en rapportage af en starten met een proefperiode.",
+ "h3t":"Samen groeien","h3d":"Regelmatige evaluaties houden de kwaliteit hoog, en de ondersteuning groeit mee met uw bedrijf.",
+ "c.eyebrow":"Contact","c.title":"Laten we praten over uw bedrijf","c.lead":"Vertel ons kort waar u behoefte aan heeft. We reageren binnen één werkdag.",
+ "f.name":"Naam","f.company":"Bedrijf","f.email":"E-mail","f.topic":"Ik heb interesse in","f.msg":"Bericht",
+ "f.ph":"Vertel ons over uw bedrijf en waarmee we u kunnen helpen\u2026","f.send":"Verstuur bericht",
+ "f.note":"Uw gegevens worden alleen gebruikt om op uw vraag te reageren.","f.thanks":"Bedankt! Uw bericht is verstuurd. We nemen snel contact met u op.",
+ "o1":"Klantenservice","o2":"After-sales","o3":"E-commerce operatie","o4":"Marketing","o5":"Iets anders",
+ "foot.tag":"Wereldwijde remote support"
+},
+th:{
+ "nav.services":"บริการ","nav.why":"ทำไมต้องเรา","nav.how":"ขั้นตอนการทำงาน","nav.cta":"ติดต่อเรา",
+ "hero.eyebrow":"บริการซัพพอร์ตทางไกลระดับสากลสำหรับธุรกิจออนไลน์",
+ "hero.title":'ลูกค้าของคุณ<em class="gold-text">ได้รับการดูแลอย่างดี</em> ทีมของคุณมีเวลาเติบโต',
+ "hero.lead":"Chona Plus ดูแลงานบริการลูกค้า บริการหลังการขาย และงานประจำวันของร้านค้าออนไลน์แทนคุณ เพื่อให้คุณโฟกัสกับการขยายธุรกิจได้เต็มที่",
+ "hero.cta1":"เริ่มพูดคุยกับเรา","hero.cta2":"ดูบริการทั้งหมด",
+ "clk.title":"ทีมเดียว ครอบคลุมทุกเขตเวลา","clk.foot":"ดูแลลูกค้าของคุณ ไม่ว่าพวกเขาจะอยู่ที่ใด",
+ "svc.eyebrow":"บริการของเรา","svc.title":"ทุกอย่างที่เกิดขึ้นหลังลูกค้ากด \u201cใส่ตะกร้า\u201d",
+ "svc.lead":"บริการที่ยืดหยุ่นและเชื่อมต่อกับเครื่องมือและกระบวนการเดิมของคุณได้ทันที ไม่ว่าคุณจะต้องการเพียงไม่กี่ชั่วโมงต่อสัปดาห์ หรือทีมเสริมแบบเต็มรูปแบบ",
+ "s1t":"บริการลูกค้า","s1d":"ตอบกลับอย่างเป็นมิตรและถูกต้องผ่านอีเมล แชท และระบบเฮลป์เดสก์ ในหลายภาษา ด้วยน้ำเสียงที่สอดคล้องกับแบรนด์ของคุณ",
+ "s2t":"บริการหลังการขาย","s2d":"ดูแลการคืนสินค้า การเคลมประกัน และข้อร้องเรียนอย่างใส่ใจ ตั้งแต่การติดต่อครั้งแรกจนถึงการแก้ไขปัญหา",
+ "s3t":"งานอีคอมเมิร์ซ","s3d":"จัดการคำสั่งซื้อ ลงรายการสินค้า อัปเดตสต็อก และดูแลให้ร้านค้าออนไลน์ทำงานได้อย่างราบรื่น",
+ "s4t":"การตลาด","s4d":"จดหมายข่าว คอนเทนต์โซเชียลมีเดีย คำบรรยายสินค้า และการสนับสนุนแคมเปญที่ทำให้ลูกค้ากลับมาซื้อซ้ำ",
+ "s5t":"ประสานงานโลจิสติกส์","s5d":"ประสานงานกับบริษัทขนส่ง ซัพพลายเออร์ และศูนย์ซ่อม เพื่อให้การจัดส่งและการซ่อมเป็นไปตามกำหนด",
+ "s6t":"งานสนับสนุนหลังบ้าน","s6d":"งานธุรการ งานเอกสาร งานจดทะเบียน และงานเล็ก ๆ ที่กินเวลาของคุณไปทั้งสัปดาห์",
+ "s7t":"แปลภาษาและโลคัลไลซ์","s7d":"แปลและปรับเว็บไซต์ หน้าสินค้า อีเมล และบทความช่วยเหลือ ให้เหมาะกับลูกค้าที่ใช้ภาษาอังกฤษ ดัตช์ ไทย และญี่ปุ่น","s8t":"รีวิวและชื่อเสียงแบรนด์","s8d":"ตอบรีวิวอย่างมืออาชีพบนแพลตฟอร์มอย่าง Trustpilot และ Google เปลี่ยนความคิดเห็นของลูกค้าให้กลายเป็นความไว้วางใจ","s9t":"ระบบซัพพอร์ตอัตโนมัติ","s9d":"ศูนย์ช่วยเหลือ หน้าคำถามที่พบบ่อย เทมเพลตคำตอบ และเวิร์กโฟลว์ที่ใช้ AI ช่วย ตอบลูกค้าได้เร็วขึ้นโดยยังคงความใส่ใจแบบมนุษย์",
+ "o6":"แปลภาษาและโลคัลไลซ์","o7":"รีวิวและชื่อเสียงแบรนด์","o8":"ระบบซัพพอร์ตอัตโนมัติ",
+ "why.eyebrow":"ทำไมต้อง Chona Plus","why.title":"ประสบการณ์จริง ไม่ใช่สคริปต์คอลเซ็นเตอร์",
+ "why.lead":"เราเข้าใจธุรกิจอีคอมเมิร์ซจากประสบการณ์ตรง และดูแลลูกค้าของคุณเหมือนที่คุณดูแลเอง",
+ "w1t":"ครอบคลุมหลายเขตเวลา","w1d":"เราทำงานครอบคลุมทั้งยุโรปและเอเชีย ลูกค้าของคุณจึงได้รับคำตอบเร็วขึ้น ไม่ว่าจะอยู่ที่ใด",
+ "w2t":"รองรับ 4 ภาษา","w2d":"สื่อสารอย่างชัดเจนและเป็นธรรมชาติในภาษาอังกฤษ ดัตช์ ไทย และญี่ปุ่น",
+ "w3t":"เชี่ยวชาญอีคอมเมิร์ซ","w3d":"ประสบการณ์หลายปีกับร้านค้าออนไลน์ ระบบเฮลป์เดสก์ กระบวนการรับประกัน และเครือข่ายตัวแทนจำหน่าย",
+ "w4t":"ยืดหยุ่นและขยายได้","w4d":"เพิ่มกำลังในช่วงไฮซีซั่น ลดลงในช่วงที่เงียบ จ่ายเฉพาะส่วนที่คุณใช้จริง",
+ "how.eyebrow":"ขั้นตอนการทำงาน","how.title":"เริ่มต้นได้ใน 3 ขั้นตอน",
+ "h1t":"ทำความรู้จัก","h1d":"เราเรียนรู้เกี่ยวกับธุรกิจ ลูกค้า และจุดที่คุณต้องการความช่วยเหลือ",
+ "h2t":"วางระบบ","h2d":"เชื่อมต่อกับเครื่องมือของคุณ กำหนดน้ำเสียง กระบวนการ และการรายงานผล แล้วเริ่มต้นด้วยช่วงทดลองงาน",
+ "h3t":"เติบโตไปด้วยกัน","h3d":"ติดตามผลอย่างสม่ำเสมอเพื่อรักษาคุณภาพ และขยายการดูแลไปพร้อมกับธุรกิจของคุณ",
+ "c.eyebrow":"ติดต่อเรา","c.title":"มาคุยเรื่องธุรกิจของคุณกัน","c.lead":"บอกเราสั้น ๆ ว่าคุณต้องการความช่วยเหลือด้านใด เราจะติดต่อกลับภายใน 1 วันทำการ",
+ "f.name":"ชื่อ","f.company":"บริษัท","f.email":"อีเมล","f.topic":"บริการที่สนใจ","f.msg":"ข้อความ",
+ "f.ph":"เล่าให้เราฟังเกี่ยวกับธุรกิจของคุณและสิ่งที่ต้องการให้เราช่วย\u2026","f.send":"ส่งข้อความ",
+ "f.note":"ข้อมูลของคุณจะใช้เพื่อตอบกลับคำถามของคุณเท่านั้น","f.thanks":"ขอบคุณ! ส่งข้อความเรียบร้อยแล้ว เราจะติดต่อกลับโดยเร็ว",
+ "o1":"บริการลูกค้า","o2":"บริการหลังการขาย","o3":"งานอีคอมเมิร์ซ","o4":"การตลาด","o5":"อื่น ๆ",
+ "foot.tag":"บริการซัพพอร์ตทางไกลระดับสากล"
+},
+ja:{
+ "nav.services":"サービス","nav.why":"選ばれる理由","nav.how":"ご利用の流れ","nav.cta":"お問い合わせ",
+ "hero.eyebrow":"オンラインビジネスのためのグローバル・リモートサポート",
+ "hero.title":'お客様対応は<em class="gold-text">私たちに</em>。あなたはビジネスの成長に。',
+ "hero.lead":"Chona Plusは、カスタマーサービス、アフターサービス、ECサイトの日々の運営を代行し、あなたが本業に集中できる環境をつくります。",
+ "hero.cta1":"相談する","hero.cta2":"サービスを見る",
+ "clk.title":"ひとつのチームで、すべてのタイムゾーンに","clk.foot":"お客様がどこにいても、しっかりサポート",
+ "svc.eyebrow":"サービス内容","svc.title":"「カートに入れる」の、その先すべてを。",
+ "svc.lead":"既存のツールや業務フローにそのまま組み込める柔軟なサポート。週数時間のご依頼から専任チームの拡張まで対応します。",
+ "s1t":"カスタマーサービス","s1d":"メール、チャット、ヘルプデスクで、ブランドのトーンに合わせた丁寧で正確な対応を多言語で行います。",
+ "s2t":"アフターサービス","s2d":"返品、保証申請、クレームを、最初のご連絡から解決まで丁寧に対応します。",
+ "s3t":"EC運営","s3d":"受注処理、商品登録、在庫更新など、ECサイトの円滑な運営を支えます。",
+ "s4t":"マーケティング","s4d":"メールマガジン、SNSコンテンツ、商品説明文、キャンペーン支援でリピーターを増やします。",
+ "s5t":"物流コーディネート","s5d":"配送業者、仕入先、修理工場と連携し、配送や修理を予定どおりに進めます。",
+ "s6t":"バックオフィス支援","s6d":"事務作業、書類作成、各種登録など、時間を奪う細かな業務を引き受けます。",
+ "s7t":"翻訳・ローカライズ","s7d":"ウェブサイト、商品ページ、メール、ヘルプ記事を、英語・オランダ語・タイ語・日本語のお客様向けに翻訳し、最適化します。","s8t":"レビュー・評判管理","s8d":"TrustpilotやGoogleなどのレビューに丁寧に返信し、お客様の声を信頼へとつなげます。","s9t":"サポートの自動化","s9d":"ヘルプセンター、FAQページ、返信テンプレート、AIを活用したワークフローで、温かみを保ちながら、より速くお客様に対応します。",
+ "o6":"翻訳・ローカライズ","o7":"レビュー・評判管理","o8":"サポートの自動化",
+ "why.eyebrow":"Chona Plusが選ばれる理由","why.title":"マニュアル通りではない、現場で培った経験",
+ "why.lead":"ECの現場を内側から知る私たちが、あなたと同じ気持ちでお客様に接します。",
+ "w1t":"タイムゾーンを越えて","w1d":"ヨーロッパとアジアをまたいで業務を行うため、お客様がどこにいても、より早く返信が届きます。",
+ "w2t":"4か国語に対応","w2d":"英語、オランダ語、タイ語、日本語で、自然で分かりやすいコミュニケーションを提供します。",
+ "w3t":"ECの実務ノウハウ","w3d":"ECサイト、ヘルプデスクシステム、保証対応、販売店ネットワークに関する長年の実務経験があります。",
+ "w4t":"柔軟でスケーラブル","w4d":"繁忙期には拡大、閑散期には縮小。必要な分だけご利用いただけます。",
+ "how.eyebrow":"ご利用の流れ","how.title":"3つのステップでスタート",
+ "h1t":"ヒアリング","h1d":"御社のビジネス、お客様、サポートが必要な領域をお伺いします。",
+ "h2t":"導入準備","h2d":"既存ツールとの連携、対応トーン、業務フロー、レポート方法を決め、トライアル期間から開始します。",
+ "h3t":"共に成長","h3d":"定期的な振り返りで品質を維持し、ビジネスの成長に合わせてサポートを拡大します。",
+ "c.eyebrow":"お問い合わせ","c.title":"御社のビジネスについてお聞かせください","c.lead":"ご要望を簡単にお知らせください。1営業日以内にご連絡いたします。",
+ "f.name":"お名前","f.company":"会社名","f.email":"メールアドレス","f.topic":"ご興味のあるサービス","f.msg":"メッセージ",
+ "f.ph":"御社のビジネスとご希望のサポート内容をお聞かせください\u2026","f.send":"送信する",
+ "f.note":"ご入力いただいた情報は、お問い合わせへの回答にのみ使用します。","f.thanks":"ありがとうございます。メッセージを送信しました。近日中にご連絡いたします。",
+ "o1":"カスタマーサービス","o2":"アフターサービス","o3":"EC運営","o4":"マーケティング","o5":"その他",
+ "foot.tag":"グローバル・リモートサポート"
+}};
+
+(function(){
+  var FLAGS={"en": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3CclipPath%20id%3D%22t%22%3E%3Cpath%20d%3D%22M30%2C20h30v20zv20h-30zh-30v-20zv-20h30z%22/%3E%3C/clipPath%3E%3Crect%20width%3D%2260%22%20height%3D%2240%22%20fill%3D%22%23012169%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M0%2C0L60%2C40M60%2C0L0%2C40%22%20clip-path%3D%22url%28%23t%29%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2212%22/%3E%3Cpath%20d%3D%22M30%2C0v40M0%2C20h60%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%227%22/%3E%3C/svg%3E", "nl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%2321468B%22/%3E%3Crect%20width%3D%229%22%20height%3D%224%22%20fill%3D%22%23fff%22/%3E%3Crect%20width%3D%229%22%20height%3D%222%22%20fill%3D%22%23AE1C28%22/%3E%3C/svg%3E", "th": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%23A51931%22/%3E%3Crect%20y%3D%221%22%20width%3D%229%22%20height%3D%224%22%20fill%3D%22%23F4F5F8%22/%3E%3Crect%20y%3D%222%22%20width%3D%229%22%20height%3D%222%22%20fill%3D%22%232D2A4A%22/%3E%3C/svg%3E", "ja": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%206%22%3E%3Crect%20width%3D%229%22%20height%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%224.5%22%20cy%3D%223%22%20r%3D%221.8%22%20fill%3D%22%23BC002D%22/%3E%3C/svg%3E"}, CODES={"en": "EN", "nl": "NL", "th": "TH", "ja": "JA"};
+  var root=document.documentElement, langBox=document.getElementById('lang'), thanks=location.hash==='#thanks';
+  function setLang(l){
+    var d=I18N[l]||I18N.en;
+    root.lang=l;
+    document.getElementById('langFlag').src=FLAGS[l]; document.getElementById('langCode').textContent=CODES[l];
+    document.querySelectorAll('.lang-menu button').forEach(function(b){b.classList.toggle('on',b.dataset.set===l)});
+    document.querySelectorAll('.pill').forEach(function(p){p.classList.toggle('on',p.dataset.set===l)});
+    document.querySelectorAll('[data-i]').forEach(function(el){var k=el.getAttribute('data-i'); if(d[k]!=null) el.innerHTML=d[k];});
+    document.getElementById('f-msg').placeholder=d['f.ph'];
+    document.getElementById('formLang').value=l;
+    if(thanks){var n=document.getElementById('note');n.textContent=d['f.thanks'];n.className='note thanks';}
+    try{localStorage.setItem('cp-lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('cp-lang')}catch(e){}
+  var nav=(navigator.language||'en').slice(0,2).toLowerCase();
+  setLang(saved || (I18N[nav]?nav:'en'));
+  var lb=document.getElementById('langBtn');
+  function closeMenu(){langBox.classList.remove('open');lb.setAttribute('aria-expanded','false')}
+  lb.addEventListener('click',function(e){e.stopPropagation();var o=langBox.classList.toggle('open');lb.setAttribute('aria-expanded',o)});
+  document.querySelectorAll('.lang-menu button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);tick();closeMenu()})});
+  document.addEventListener('click',function(e){if(!langBox.contains(e.target))closeMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
+  document.querySelectorAll('.pill').forEach(function(p){p.addEventListener('click',function(){setLang(p.dataset.set);tick();})});
+
+  function t(tz){try{return new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:tz})}catch(e){return '--:--'}}
+  function tick(){
+    var lang=root.lang||'en', now=new Date();
+    document.querySelectorAll('.clk').forEach(function(c){
+      var tz=c.dataset.tz, hm;
+      try{hm=now.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:tz})}catch(e){return}
+      var h=+hm.slice(0,2), m=+hm.slice(3,5);
+      c.querySelector('.tm').textContent=hm;
+      c.querySelector('.bar i').style.left=((h*60+m)/1440*100)+'%';
+      var wd=''; try{wd=now.toLocaleDateString(lang,{weekday:'long',timeZone:tz})}catch(e){}
+      c.querySelector('.dn').textContent=(h>=7&&h<19?'\u2600\uFE0E ':'\u263E ')+wd;
+    });
+  }
+  tick(); setInterval(tick,30000);
+
+  var h=document.querySelector('header');
+  function onScroll(){h.classList.toggle('scrolled',scrollY>20)}
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
+  if(thanks) setTimeout(function(){document.getElementById('contact').scrollIntoView()},100);
+})();
+</script>
+</body>
+</html>
